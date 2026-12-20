@@ -1,1 +1,0 @@
-# SHIJIN RAJ — Portfolio\n\nLightweight static portfolio built with HTML, CSS and JavaScript.\n\nVercel project root directory: `shijin-portfolio`. No build command or install step is required.\n\nBefore publishing publicly, replace `hello@shijinraj.dev` in `index.html` with your preferred contact email and add real links to your projects.
